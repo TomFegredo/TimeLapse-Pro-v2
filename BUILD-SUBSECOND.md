@@ -1,0 +1,4 @@
+# TimeLapse Pro — experimental source modification
+Slider positions: burst, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, then original intervals. Default 1 second. Separate application ID; original Java namespace retained. Original shooting logic retained, including its timing compensation; actual cadence is not guaranteed. RAW and exposure settings are configured on camera before launching the app.
+
+Build requires JDK 8, Android SDK platform 10, compatible build tools (AGP 3.5.0), Gradle 5.4.1 and access to legacy repositories including JitPack and OpenMemories Framework. Set ANDROID_HOME or create local.properties with sdk.dir pointing to your SDK. Run `./gradlew assembleDebug`. If successful, locate APK under app/build/outputs/apk/debug/. Install using Sony-PMCA-RE. Legacy dependencies may need repair. No APK has been built or tested here: Gradle download failed. Test on camera before relying on it.
